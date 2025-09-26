@@ -1,0 +1,32 @@
+DMCA TAKEDOWN NOTICE TEMPLATE
+
+[Date]
+
+To: [Platform Provider / Hosting Service]
+Attn: DMCA Agent / Legal Department
+
+Re: DMCA Takedown Notice - Copyright Infringement of LinguaLive Technology
+
+Dear Sir/Madam,
+
+I, Vasil Dytynnik, representing LinguaLive Technologies, hereby submit this DMCA takedown
+notice under Section 512(c) of the Digital Millennium Copyright Act.
+
+1. COPYRIGHTED WORK:
+   - LinguaLive Synchronous Translation System
+   - Published: September 26, 2025
+   - Repository: https://github.com/[username]/lingualive-patent
+   - Patent Applications: USPTO [PENDING], EPO [PENDING]
+2. INFRINGING MATERIAL:
+   URL: [Infringing URL]
+   Description: [Description of infringement]
+3. GOOD FAITH BELIEF:
+   I have a good faith belief that use of the copyrighted materials described
+   above is not authorized by the copyright owner, its agent, or the law.
+4. ACCURACY STATEMENT:
+   I swear, under penalty of perjury, that the information in this notification
+   is accurate and that I am authorized to act on behalf of the copyright owner.
+
+Signature: _______________________  
+Vasil Dytynnik, LinguaLive Technologies  
+Date: [Date]

@@ -1,0 +1,17 @@
+PATENT PENDING NOTICE
+=====================
+
+This technology is the subject of patent applications:
+
+United States Patent and Trademark Office (USPTO)
+Application Number: [PENDING]
+Filing Date: December 2025
+Title: "System and Method for Automatic Synchronous Bidirectional Speech Translation"
+
+European Patent Office (EPO)
+Application Number: [PENDING]
+Filing Date: December 2025
+PCT International Application: [PENDING]
+
+Prior Art Establishment Date: September 26, 2025
+GitHub Repository Hash: [Auto-generated upon commit]
